@@ -11,7 +11,7 @@ class Transformer(BaseTransformer):
     fields = dict(
         company="Company Name",
         location="Location of Layoffs",
-        notice_date="WARN Date",
+        date="WARN Date",
         effective_date="Effective Date",
         jobs="Number Affected",
     )
@@ -20,7 +20,6 @@ class Transformer(BaseTransformer):
         "2108-10-23 00:00:00": datetime(2018, 10, 23),
         "2108-11-01 00:00:00": datetime(2018, 11, 1),
         "Staggered": None,
-        "5/4/204": datetime(2024, 5, 4),
     }
     jobs_corrections = {
         "---": None,
@@ -35,6 +34,8 @@ class Transformer(BaseTransformer):
         "1900-02-07 00:00:00": 38,
         "9891 Remote Workers (2 from RI)": 2,
         "1 (Remote worker)": 1,
+        "3 RI-Based Employees": 3,
+        "Up to 587 - Relocation offered": 587,
     }
 
     def transform_company(self, value: str) -> str:
