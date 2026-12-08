@@ -16,7 +16,8 @@ class Transformer(BaseTransformer):
         location="City",
         notice_date="Notice Date",
         effective_date="Layoff Date",
-        jobs="Number of Employees Affected",
+        #        jobs="Number of Employees Affected",
+        jobs="Emp #",
     )
     date_format = ("%m/%d/%Y", "%Y-%m-%d %H:%M:%S")
     date_corrections = {
