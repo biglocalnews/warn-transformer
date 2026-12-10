@@ -203,6 +203,7 @@ class Transformer(BaseTransformer):
         "beginning 3/1/2027; ending 6/15/2027": datetime(2027, 3, 1),
         "beginning 12/31/2026; ending 12/31/2027": datetime(2026, 12, 31),
         "2/5/2027 - 3/31/2027": datetime(2027, 2, 5),
+        "beginning 12/31/2026; ending 2/6/2027": datetime(2026, 12, 31),
     }
 
     jobs_corrections = {

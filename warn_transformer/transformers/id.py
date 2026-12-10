@@ -51,6 +51,7 @@ class Transformer(BaseTransformer):
         "324 (32 in ID)": 32,
         "(1 in ID)": 1,
         "106 (1 in ID)": 1,
+        "120 (31 in ID)": 31,
     }
 
     def transform_date(self, value: str) -> typing.Optional[str]:

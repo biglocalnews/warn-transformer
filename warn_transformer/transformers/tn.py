@@ -88,6 +88,7 @@ class Transformer(BaseTransformer):
         "2027-12-17": datetime(2026, 12, 17),  # Year changed
         "12-17-2027": datetime(2026, 12, 17),  # Year changed, really
         "Conditional": None,
+        "12-8-2026, 12-22-2026": datetime(2026, 12, 8),
     }
 
     def transform_date(self, value: str) -> typing.Optional[str]:
