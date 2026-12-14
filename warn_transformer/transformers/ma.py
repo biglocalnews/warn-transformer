@@ -165,6 +165,7 @@ class Transformer(BaseTransformer):
         "12/09/2026 - 06/30/2027": datetime(2026, 12, 9),  # note 2026
         "12/31/2026-1/31/2027": datetime(2026, 12, 31),
         "12/20/2026 - 01/04/2027": datetime(2026, 12, 20),
+        "2/6/2027, 3/31/2027, 6/30/2027": datetime(2027, 2, 6),
     }
     jobs_corrections = {
         "": None,
