@@ -33,6 +33,7 @@ class Transformer(BaseTransformer):
         "03/09/2121": datetime(2021, 3, 9),
         "03/30/3030": datetime(2020, 3, 30),
         "11/10/2001": datetime(2026, 11, 10),
+        "12/14/2001": datetime(2026, 12, 14),
     }
 
     def check_if_temporary(self, row: typing.Dict) -> typing.Optional[bool]:
