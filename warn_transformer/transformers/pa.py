@@ -207,6 +207,8 @@ class Transformer(BaseTransformer):
         "2/6/2027 (Chestnut Street location); 1/30/2027 (Franklin Mills Circle location)": datetime(
             2027, 1, 30
         ),
+        "beginning 2/14/2027; ending 7/30/2027": datetime(2027, 2, 14),
+        "beginning 2/15/2027; ending 4/14/2027": datetime(2027, 2, 15),
     }
 
     jobs_corrections = {
@@ -237,6 +239,7 @@ class Transformer(BaseTransformer):
         "7 -- PA Remote Employees": 7,
         "15 (PA based employees)": 15,
         "25 (Chestnut Street location); 10 (Franklin Mills Circle location)": 35,
+        "107 Nationwide (55 Pennsylvania Residents)": 55,
     }
 
     def transform_date(self, value: str) -> typing.Optional[str]:

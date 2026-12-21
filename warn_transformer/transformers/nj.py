@@ -272,6 +272,7 @@ class Transformer(BaseTransformer):
         "2/17/27 - 2/19/27": datetime(2027, 2, 17),
         "3/31/27 - 6/30/27": datetime(2027, 3, 31),
         "3/19/27 - 5/1/27": datetime(2027, 3, 19),
+        "3/19/27 - 4/2/27": datetime(2027, 3, 19),
     }
 
     def transform_jobs(self, value: str) -> typing.Optional[int]:

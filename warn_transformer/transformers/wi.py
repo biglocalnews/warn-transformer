@@ -38,6 +38,7 @@ class Transformer(BaseTransformer):
         "54 (0)": 54,
         "TBD (0)": 0,
         "126 (+126)": 126,
+        "196 (0)": 0,
     }
 
     def transform_company(self, value: str) -> str:
