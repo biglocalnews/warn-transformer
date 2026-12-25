@@ -73,6 +73,7 @@ class Transformer(BaseTransformer):
         "12/20/2026 - 01/04/2027": datetime(2026, 12, 20),
         "01/01/2027 - 01/29/2027": datetime(2027, 1, 1),
         "02/01/2027 - 06/01/2027": datetime(2027, 2, 1),
+        "Temporary 02/15/2027 - 02/22/2027": datetime(2027, 2, 15),
     }
     jobs_corrections = {
         "103 (REVISED) 10/22/2020 108": 103,
@@ -94,6 +95,7 @@ class Transformer(BaseTransformer):
         "9 50": 59,
         "3 (remote workers from MD)": 3,
         "50 - 60": 50,
+        "25 - 30": 25,
         "5 (Remote workers in MD)": 5,
         "3 (Remote workers in MD)": 3,
         "4(Remote workers in MD)": 4,
